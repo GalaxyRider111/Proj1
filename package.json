@@ -1,0 +1,23 @@
+{
+  "name": "proj1",
+  "version": "1.0.0",
+  "description": "climbing the learning curve :]",
+  "homepage": "https://github.com/GalaxyRider111/Proj1#readme",
+  "bugs": {
+    "url": "https://github.com/GalaxyRider111/Proj1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GalaxyRider111/Proj1.git"
+  },
+  "license": "ISC",
+  "author": "Gabe",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
